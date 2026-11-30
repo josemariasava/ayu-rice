@@ -89,7 +89,8 @@
         "tooltip-format-wifi": "{essid} ({signalStrength}%)",
         "tooltip-format-ethernet": "{ifname}: {ipaddr}",
         "tooltip-format-disconnected": "disconnected",
-        "on-click": "nm-connection-editor"
+        "on-click": "kitty --class nmtui -e nmtui-connect",
+        "on-click-right": "nm-connection-editor"
     },
 
     "battery": {

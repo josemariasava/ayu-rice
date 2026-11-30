@@ -106,6 +106,7 @@ Full cheat sheet: [`.config/hypr/KEYBINDS.md`](.config/hypr/KEYBINDS.md). Highli
 | `Super+D` | App launcher (rofi) |
 | `Super+Shift+T` | Toggle Mirage ⇄ Light |
 | `Super+Shift+E` | Power menu (wlogout) |
+| `Super+W` | Wi-Fi picker (nmtui-connect); also left-click the Waybar network icon (right-click = connection editor) |
 | `Super+L` | Lock screen |
 | `Super+Left/Right-drag` | Move / resize floating window |
 | `Print` / `Super+Print` | Screenshot (full / region) → clipboard |
